@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Reaction_Whac_A_Mole.srcs/sources_1/new/main_game.v" \
+"../../../../Reaction_Whac_A_Mole.srcs/sim_1/new/main_game_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
